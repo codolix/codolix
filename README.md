@@ -61,11 +61,9 @@ Welcome to **codolix** — an engineering-focused GitHub profile dedicated to sh
 ## Featured Projects
 
 <!-- REPOS:START -->
-| Repository | Focus | Links |
-| :--- | :--- | :--- |
-| **[`codolix/codolix`](https://github.com/codolix/codolix)** | Adaptive GitHub profile README, SVG branding system, and automated GitHub Actions stats pipeline. | [Source](https://github.com/codolix/codolix) |
-
-> New open-source projects are on the way. **Follow [@codolix](https://github.com/codolix)** to see upcoming releases — this table updates automatically as repositories go live.
+| Repository | Description | Language | Stars | Forks |
+| :--- | :--- | :--- | :---: | :---: |
+| **[`unseen-stars`](https://github.com/codolix/unseen-stars)** | See the struggle before the scolding. Open-source, privacy-first bilingual (EN/HI) awareness toolkit helping parents and teachers understand unseen learning, sensory, and emotional challenges in students. | `JavaScript` | `0` | `0` |
 <!-- REPOS:END -->
 
 ---

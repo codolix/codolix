@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286" role="img" aria-labelledby="stats-title-dark">
+  <title id="stats-title-dark">GitHub Snapshot for codolix</title>
+  <defs>
+    <linearGradient id="stats-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="stats-accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="284" rx="16" fill="url(#stats-bg-dark)" stroke="#30363D" stroke-width="1.3"/>
+  <rect x="42" y="1" width="1116" height="2.5" rx="1.25" fill="url(#stats-accent-dark)" opacity="0.8"/>
+
+  <!-- Header -->
+  <text x="42" y="47" class="sans" font-size="21" font-weight="700" fill="#F8FAFC">GitHub Snapshot</text>
+  <text x="228" y="47" class="mono" font-size="13.5" fill="#64748B">@codolix</text>
+  <g transform="translate(966, 26)">
+    <rect width="192" height="30" rx="15" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.1"/>
+    <text x="96" y="19.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#7DD3FC">MEMBER SINCE DEC 2026</text>
+  </g>
+
+  
+    <g transform="translate(42, 82)">
+      <rect width="264" height="106" rx="12" fill="#111827" stroke="#1F2937" stroke-width="1.2"/>
+      <rect x="0" y="18" width="3.5" height="32" rx="1.75" fill="#38BDF8"/>
+      <text x="20" y="34" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#64748B">PUBLIC REPOS</text>
+      <text x="20" y="72" class="sans" font-size="36" font-weight="800" fill="#F8FAFC">1</text>
+      <text x="20" y="93" class="sans" font-size="12.5" fill="#94A3B8">0 public gists</text>
+    </g>
+    <g transform="translate(326, 82)">
+      <rect width="264" height="106" rx="12" fill="#111827" stroke="#1F2937" stroke-width="1.2"/>
+      <rect x="0" y="18" width="3.5" height="32" rx="1.75" fill="#FBBF24"/>
+      <text x="20" y="34" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#64748B">TOTAL STARS</text>
+      <text x="20" y="72" class="sans" font-size="36" font-weight="800" fill="#F8FAFC">0</text>
+      <text x="20" y="93" class="sans" font-size="12.5" fill="#94A3B8">Across original repos</text>
+    </g>
+    <g transform="translate(610, 82)">
+      <rect width="264" height="106" rx="12" fill="#111827" stroke="#1F2937" stroke-width="1.2"/>
+      <rect x="0" y="18" width="3.5" height="32" rx="1.75" fill="#A78BFA"/>
+      <text x="20" y="34" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#64748B">FOLLOWERS</text>
+      <text x="20" y="72" class="sans" font-size="36" font-weight="800" fill="#F8FAFC">0</text>
+      <text x="20" y="93" class="sans" font-size="12.5" fill="#94A3B8">GitHub community</text>
+    </g>
+    <g transform="translate(894, 82)">
+      <rect width="264" height="106" rx="12" fill="#111827" stroke="#1F2937" stroke-width="1.2"/>
+      <rect x="0" y="18" width="3.5" height="32" rx="1.75" fill="#34D399"/>
+      <text x="20" y="34" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#64748B">TOTAL FORKS</text>
+      <text x="20" y="72" class="sans" font-size="36" font-weight="800" fill="#F8FAFC">0</text>
+      <text x="20" y="93" class="sans" font-size="12.5" fill="#94A3B8">Open-source reuse</text>
+    </g>
+  
+    <text x="42" y="216" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#64748B">LANGUAGE DISTRIBUTION</text>
+    <rect x="42" y="228" width="1116" height="12" rx="6" fill="#1E293B"/>
+    <rect x="42" y="228" width="180" height="12" rx="6" fill="url(#stats-accent-dark)" opacity="0.65"/>
+    <text x="42" y="261" class="sans" font-size="13" fill="#94A3B8">Fresh profile launched · Language breakdown populates automatically as code repositories are published.</text>
+</svg>

@@ -63,7 +63,8 @@ Welcome to **codolix** — an engineering-focused GitHub profile dedicated to sh
 <!-- REPOS:START -->
 | Repository | Description | Language | Stars | Forks |
 | :--- | :--- | :--- | :---: | :---: |
-| **[`unseen-stars`](https://github.com/codolix/unseen-stars)** | See the struggle before the scolding. Open-source, privacy-first bilingual (EN/HI) awareness toolkit helping parents and teachers understand unseen learning, sensory, and emotional challenges in students. | `JavaScript` | `0` | `0` |
+| **[`meme-shorts-engine`](https://github.com/codolix/meme-shorts-engine)** | Zero-cost open-source YouTube Shorts engine generating 100% original 3-act animated relatable meme Shorts (1080x1920 30fps) with synthesized comedy SFX using pure Python + Pillow + FFmpeg. Includes optional YouTube Data API v3 GitHub Actions auto-uploader. | `—` | `0` | `0` |
+| **[`unseen-stars`](https://github.com/codolix/unseen-stars)** | See the struggle before the scolding. Open-source, privacy-first bilingual (EN/HI) awareness toolkit helping parents and teachers understand unseen learning, sensory, and emotional challenges in students. | `HTML` | `0` | `0` |
 <!-- REPOS:END -->
 
 ---
